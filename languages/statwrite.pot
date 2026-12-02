@@ -1,0 +1,2012 @@
+# Copyright (C) 2026 Mr Noctis
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Statwrite – Analytics, AI Writer & Console Connector 0.5.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/statwrite\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-24T08:51:55+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: statwrite\n"
+
+#. Plugin Name of the plugin
+#: statwrite.php
+msgid "Statwrite – Analytics, AI Writer & Console Connector"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: statwrite.php
+msgid "https://wp-hub.org"
+msgstr ""
+
+#. Description of the plugin
+#: statwrite.php
+msgid "Cookie-free visitor analytics and an AI article writer (WP-Hub console or your own AI provider), with optional speed, security and uptime reports from the WP-Hub console."
+msgstr ""
+
+#. Author of the plugin
+#: statwrite.php
+msgid "Mr Noctis"
+msgstr ""
+
+#. translators: %s: time difference, for example "5 minutes".
+#: admin/views/cloud.php:39
+#: admin/views/cloud.php:41
+#: admin/views/dashboard.php:60
+#: admin/views/settings.php:13
+#: admin/views/settings.php:29
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#. translators: %s: time difference, for example "5 minutes".
+#: admin/views/cloud.php:39
+#: admin/views/settings.php:13
+msgid "Not yet"
+msgstr ""
+
+#. translators: %s: time difference, for example "5 minutes".
+#: admin/views/cloud.php:41
+msgid "No attempts yet"
+msgstr ""
+
+#. translators: %s: time difference until the next attempt.
+#: admin/views/cloud.php:43
+#: admin/views/settings.php:31
+#, php-format
+msgid "in about %s"
+msgstr ""
+
+#: admin/views/cloud.php:44
+#: admin/views/settings.php:14
+#: admin/views/settings.php:32
+msgid "Waiting to run"
+msgstr ""
+
+#: admin/views/cloud.php:53
+#: admin/views/dashboard.php:177
+msgid "Statwrite Dashboard"
+msgstr ""
+
+#: admin/views/cloud.php:54
+msgid "Cloud mode — analytics data is not stored on this site"
+msgstr ""
+
+#: admin/views/cloud.php:58
+msgid "Connection ready"
+msgstr ""
+
+#: admin/views/cloud.php:58
+msgid "Needs review"
+msgstr ""
+
+#: admin/views/cloud.php:58
+#: admin/views/cloud.php:129
+msgid "Not configured"
+msgstr ""
+
+#: admin/views/cloud.php:59
+#: admin/views/dashboard.php:183
+#: admin/views/settings.php:207
+#: admin/views/writer.php:66
+#: includes/class-admin.php:77
+#: includes/class-admin.php:78
+msgid "AI Writer"
+msgstr ""
+
+#: admin/views/cloud.php:60
+#: admin/views/dashboard.php:184
+#: includes/class-admin.php:86
+#: includes/class-admin.php:87
+#: includes/class-admin.php:174
+msgid "Settings"
+msgstr ""
+
+#: admin/views/cloud.php:69
+msgid "The site connection key is not set. Nothing is sent to the console until you enter the key in Settings."
+msgstr ""
+
+#: admin/views/cloud.php:79
+msgid "Console analytics"
+msgstr ""
+
+#. translators: %s: number of days.
+#: admin/views/cloud.php:83
+#, php-format
+msgid "Last %s day"
+msgid_plural "Last %s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/cloud.php:88
+#: admin/views/dashboard.php:193
+#: admin/views/dashboard.php:246
+#: admin/views/dashboard.php:350
+#: admin/views/dashboard.php:404
+#: admin/views/dashboard.php:443
+#: admin/views/dashboard.php:486
+msgid "Pageviews"
+msgstr ""
+
+#: admin/views/cloud.php:89
+#: admin/views/dashboard.php:256
+#: admin/views/dashboard.php:405
+#: admin/views/dashboard.php:444
+#: admin/views/dashboard.php:487
+msgid "Visitors"
+msgstr ""
+
+#: admin/views/cloud.php:90
+#: admin/views/dashboard.php:266
+msgid "Sessions"
+msgstr ""
+
+#: admin/views/cloud.php:91
+#: admin/views/dashboard.php:284
+msgid "Bounce rate"
+msgstr ""
+
+#: admin/views/cloud.php:92
+#: admin/views/dashboard.php:276
+msgid "Avg. engaged time"
+msgstr ""
+
+#: admin/views/cloud.php:94
+msgid "Only visits with a detected browser are shown; see the console analytics dashboard for other modes."
+msgstr ""
+
+#: admin/views/cloud.php:100
+#: includes/class-admin.php:159
+msgid "Queued"
+msgstr ""
+
+#. translators: %1$s: data size; %2$s: number of files.
+#: admin/views/cloud.php:105
+#, php-format
+msgid "%1$s in %2$s files"
+msgstr ""
+
+#: admin/views/cloud.php:110
+#: admin/views/settings.php:260
+msgid "Last successful sync"
+msgstr ""
+
+#: admin/views/cloud.php:112
+msgid "Last attempt:"
+msgstr ""
+
+#: admin/views/cloud.php:115
+msgid "Consecutive failures"
+msgstr ""
+
+#: admin/views/cloud.php:117
+msgid "Next attempt:"
+msgstr ""
+
+#: admin/views/cloud.php:123
+msgid "Connection status"
+msgstr ""
+
+#: admin/views/cloud.php:124
+#: admin/views/site-status.php:120
+msgid "Open console"
+msgstr ""
+
+#: admin/views/cloud.php:128
+msgid "Connection key"
+msgstr ""
+
+#: admin/views/cloud.php:129
+msgid "Configured"
+msgstr ""
+
+#: admin/views/cloud.php:132
+msgid "Last batch"
+msgstr ""
+
+#. translators: %1$s: number of events; %2$s: HTTP status code.
+#: admin/views/cloud.php:136
+#, php-format
+msgid "%1$s events — HTTP %2$s"
+msgstr ""
+
+#: admin/views/cloud.php:141
+msgid "Sync schedule"
+msgstr ""
+
+#: admin/views/cloud.php:145
+#: admin/views/settings.php:264
+msgid "Last error"
+msgstr ""
+
+#: admin/views/cloud.php:149
+msgid "Old local data"
+msgstr ""
+
+#. translators: %s: number of days.
+#: admin/views/cloud.php:153
+#, php-format
+msgid "%s summary day"
+msgid_plural "%s summary days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/cloud.php:159
+msgid "In Cloud mode, data is only placed in a temporary queue and removed from the site after a successful sync. If the console is unavailable, the site and visitors are unaffected and sending is retried later."
+msgstr ""
+
+#: admin/views/cloud.php:164
+msgid "Actions"
+msgstr ""
+
+#: admin/views/cloud.php:165
+msgid "Manual"
+msgstr ""
+
+#: admin/views/cloud.php:171
+#: admin/views/settings.php:281
+msgid "Send queue now"
+msgstr ""
+
+#: admin/views/cloud.php:176
+#: admin/views/settings.php:105
+msgid "Test connection"
+msgstr ""
+
+#: admin/views/cloud.php:179
+#: admin/views/settings.php:284
+#: includes/class-admin.php:139
+msgid "Purge local analytics data? This cannot be undone."
+msgstr ""
+
+#: admin/views/cloud.php:182
+msgid "Purge local data"
+msgstr ""
+
+#: admin/views/cloud.php:189
+msgid "Storage mode: Cloud"
+msgstr ""
+
+#: admin/views/cloud.php:190
+msgid "Settings and connection key"
+msgstr ""
+
+#: admin/views/dashboard.php:17
+msgid "Today"
+msgstr ""
+
+#. translators: %s: number of days.
+#: admin/views/dashboard.php:19
+#: admin/views/dashboard.php:21
+#: admin/views/dashboard.php:23
+#: admin/views/settings.php:36
+#: admin/views/site-status.php:239
+#, php-format
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: time difference, for example "5 minutes".
+#: admin/views/dashboard.php:60
+msgid "No processing yet"
+msgstr ""
+
+#: admin/views/dashboard.php:178
+msgid "Site analytics, speed, security, and monitoring"
+msgstr ""
+
+#: admin/views/dashboard.php:178
+msgid "Lightweight pageview and engagement analytics"
+msgstr ""
+
+#: admin/views/dashboard.php:182
+msgid "Automatic processing active"
+msgstr ""
+
+#: admin/views/dashboard.php:182
+msgid "Automatic processing disabled"
+msgstr ""
+
+#: admin/views/dashboard.php:194
+msgid "Pageviews, sources, and engagement"
+msgstr ""
+
+#: admin/views/dashboard.php:200
+msgid "No data yet"
+msgstr ""
+
+#: admin/views/dashboard.php:201
+msgid "Data starts with the first real visit. Admin and logged-in user visits are not counted by default."
+msgstr ""
+
+#: admin/views/dashboard.php:203
+msgid "Open the site in a private window"
+msgstr ""
+
+#: admin/views/dashboard.php:204
+msgid "Open the dashboard or run cron"
+msgstr ""
+
+#: admin/views/dashboard.php:205
+msgid "If caching is enabled, clear it once"
+msgstr ""
+
+#: admin/views/dashboard.php:208
+msgid "Check settings"
+msgstr ""
+
+#: admin/views/dashboard.php:209
+#: admin/views/writer.php:220
+msgid "Refresh"
+msgstr ""
+
+#: admin/views/dashboard.php:214
+msgid "Report range"
+msgstr ""
+
+#: admin/views/dashboard.php:223
+msgid "to"
+msgstr ""
+
+#: admin/views/dashboard.php:225
+#: admin/views/dashboard.php:571
+msgid "Last processed:"
+msgstr ""
+
+#: admin/views/dashboard.php:230
+#: admin/views/dashboard.php:297
+msgid "Visitor quality"
+msgstr ""
+
+#: admin/views/dashboard.php:231
+msgid "Quality"
+msgstr ""
+
+#: admin/views/dashboard.php:250
+#: admin/views/dashboard.php:260
+#: admin/views/dashboard.php:270
+msgid "No previous data"
+msgstr ""
+
+#: admin/views/dashboard.php:250
+#: admin/views/dashboard.php:260
+#: admin/views/dashboard.php:270
+msgid "vs. previous period"
+msgstr ""
+
+#: admin/views/dashboard.php:279
+#: admin/views/dashboard.php:287
+msgid "Previous period:"
+msgstr ""
+
+#: admin/views/dashboard.php:290
+msgid "Visitors are based on a daily hash; the same person on different days is counted again."
+msgstr ""
+
+#: admin/views/dashboard.php:293
+msgid "Visitor quality is recorded from now on; older data is only visible in \"All\" mode."
+msgstr ""
+
+#: admin/views/dashboard.php:298
+msgid "browser detected"
+msgstr ""
+
+#: admin/views/dashboard.php:300
+msgid "Visitor quality breakdown"
+msgstr ""
+
+#: admin/views/dashboard.php:319
+msgid "Some data in this range was recorded before the visitor breakdown was enabled and is not included in the browser or bot groups."
+msgstr ""
+
+#. translators: %s: date when detailed data starts.
+#: admin/views/dashboard.php:328
+#, php-format
+msgid "Page, source, device, and event details for part of this range have been deleted. Totals are calculated from daily summaries; details are available from %s."
+msgstr ""
+
+#. translators: %s: report mode label.
+#: admin/views/dashboard.php:337
+#, php-format
+msgid "No data for this range in \"%s\" mode."
+msgstr ""
+
+#: admin/views/dashboard.php:340
+msgid "Show all visits"
+msgstr ""
+
+#: admin/views/dashboard.php:342
+msgid "Choose another range."
+msgstr ""
+
+#: admin/views/dashboard.php:349
+msgid "Daily pageviews"
+msgstr ""
+
+#: admin/views/dashboard.php:353
+msgid "Total pageviews:"
+msgstr ""
+
+#: admin/views/dashboard.php:355
+msgid "Peak day:"
+msgstr ""
+
+#: admin/views/dashboard.php:355
+msgid "pageviews on"
+msgstr ""
+
+#: admin/views/dashboard.php:359
+msgid "Daily pageviews chart"
+msgstr ""
+
+#. translators: %1$s: date; %2$s: pageviews; %3$s: visitors.
+#: admin/views/dashboard.php:379
+#, php-format
+msgid "%1$s — %2$s pageviews, %3$s visitors"
+msgstr ""
+
+#: admin/views/dashboard.php:396
+msgid "Top pages"
+msgstr ""
+
+#: admin/views/dashboard.php:397
+msgid "10 pages"
+msgstr ""
+
+#: admin/views/dashboard.php:403
+msgid "Page"
+msgstr ""
+
+#: admin/views/dashboard.php:406
+msgid "Avg. time"
+msgstr ""
+
+#: admin/views/dashboard.php:411
+#: admin/views/dashboard.php:449
+#: admin/views/dashboard.php:493
+msgid "No data to display."
+msgstr ""
+
+#: admin/views/dashboard.php:429
+msgid "Top 10 pages; visitors per page are unique, and one person can be counted on multiple pages."
+msgstr ""
+
+#: admin/views/dashboard.php:434
+msgid "Sources"
+msgstr ""
+
+#: admin/views/dashboard.php:435
+msgid "10 sources"
+msgstr ""
+
+#: admin/views/dashboard.php:441
+msgid "Source"
+msgstr ""
+
+#: admin/views/dashboard.php:442
+msgid "Channel"
+msgstr ""
+
+#: admin/views/dashboard.php:452
+#: includes/class-reports.php:562
+msgid "Direct"
+msgstr ""
+
+#: admin/views/dashboard.php:471
+msgid "Top 10 sources; visitors per source are unique; internal navigation is excluded, so the sum does not equal total pageviews."
+msgstr ""
+
+#: admin/views/dashboard.php:478
+msgid "Devices"
+msgstr ""
+
+#: admin/views/dashboard.php:479
+msgid "Share of total pageviews"
+msgstr ""
+
+#: admin/views/dashboard.php:485
+msgid "Device"
+msgstr ""
+
+#: admin/views/dashboard.php:488
+msgid "Share"
+msgstr ""
+
+#: admin/views/dashboard.php:516
+msgid "Visitors per device are unique; one person using multiple devices is counted in multiple rows."
+msgstr ""
+
+#: admin/views/dashboard.php:521
+msgid "Events"
+msgstr ""
+
+#: admin/views/dashboard.php:522
+msgid "Top 8 events"
+msgstr ""
+
+#: admin/views/dashboard.php:528
+msgid "Event"
+msgstr ""
+
+#: admin/views/dashboard.php:529
+msgid "Count"
+msgstr ""
+
+#: admin/views/dashboard.php:534
+msgid "No events recorded."
+msgstr ""
+
+#: admin/views/dashboard.php:546
+msgid "Events are collected from browser interactions."
+msgstr ""
+
+#. translators: %s: amount of queued data, for example "1 KB".
+#: admin/views/dashboard.php:555
+#, php-format
+msgid "%s of data is queued for processing."
+msgstr ""
+
+#: admin/views/dashboard.php:557
+#: admin/views/settings.php:248
+msgid "Process queue manually"
+msgstr ""
+
+#. translators: %s: cron event name.
+#: admin/views/dashboard.php:565
+#, php-format
+msgid "Scheduled processing is not active. Process the queue manually from the settings page or set a server cron for %s."
+msgstr ""
+
+#: admin/views/dashboard.php:572
+msgid "Settings and data retention"
+msgstr ""
+
+#. translators: %s: number of months.
+#: admin/views/settings.php:40
+msgid "Keep forever"
+msgstr ""
+
+#. translators: %s: number of months.
+#: admin/views/settings.php:40
+#, php-format
+msgid "%s month"
+msgid_plural "%s months"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/settings.php:49
+msgid "Statwrite Settings"
+msgstr ""
+
+#: admin/views/settings.php:50
+msgid "Console connection, privacy and data retention"
+msgstr ""
+
+#: admin/views/settings.php:54
+msgid "Back to dashboard"
+msgstr ""
+
+#: admin/views/settings.php:60
+#: admin/views/writer.php:73
+msgid "Settings saved."
+msgstr ""
+
+#: admin/views/settings.php:65
+msgid "Queue processed; existing data was added to analytics."
+msgstr ""
+
+#: admin/views/settings.php:73
+msgid "Cloud mode needs the site key. Until you add it, nothing is sent to the console."
+msgstr ""
+
+#: admin/views/settings.php:82
+#: admin/views/writer.php:79
+msgid "WP-Hub console"
+msgstr ""
+
+#: admin/views/settings.php:84
+msgid "Not connected"
+msgstr ""
+
+#: admin/views/settings.php:86
+#: includes/class-admin.php:154
+msgid "Connected"
+msgstr ""
+
+#: admin/views/settings.php:88
+msgid "Key saved — not tested"
+msgstr ""
+
+#: admin/views/settings.php:93
+msgid "Optional. With a free site key the dashboard also shows speed, security and uptime reports, analytics can be stored in the console, and the AI Writer can write articles for you."
+msgstr ""
+
+#: admin/views/settings.php:95
+msgid "Site key"
+msgstr ""
+
+#: admin/views/settings.php:103
+msgid "Get a key"
+msgstr ""
+
+#: admin/views/settings.php:106
+#: admin/views/writer.php:266
+msgid "Disconnect"
+msgstr ""
+
+#: admin/views/settings.php:114
+msgid "Where analytics are stored"
+msgstr ""
+
+#: admin/views/settings.php:119
+msgid "On this site"
+msgstr ""
+
+#: admin/views/settings.php:120
+msgid "Default. Visits are stored in this site's database and shown on the Statwrite dashboard. Nothing leaves your server."
+msgstr ""
+
+#: admin/views/settings.php:124
+msgid "In the WP-Hub console"
+msgstr ""
+
+#: admin/views/settings.php:125
+msgid "Keeps your database lean: visits wait in a small temporary file and are sent to the console every five minutes. Needs the site key."
+msgstr ""
+
+#: admin/views/settings.php:133
+msgid "Privacy and filtering"
+msgstr ""
+
+#: admin/views/settings.php:134
+msgid "Cookie-free"
+msgstr ""
+
+#: admin/views/settings.php:138
+msgid "Respect visitors' DNT / GPC requests"
+msgstr ""
+
+#: admin/views/settings.php:141
+msgid "Check the browser to count a visit as a real visit"
+msgstr ""
+
+#: admin/views/settings.php:142
+msgid "Known bots are always filtered. This extra check separates real browsers from scripts."
+msgstr ""
+
+#: admin/views/settings.php:145
+msgid "Do not track 404 pages"
+msgstr ""
+
+#: admin/views/settings.php:148
+msgid "Track logged-in users too"
+msgstr ""
+
+#: admin/views/settings.php:149
+msgid "Off by default so your own visits do not inflate the numbers."
+msgstr ""
+
+#: admin/views/settings.php:156
+msgid "Data retention"
+msgstr ""
+
+#: admin/views/settings.php:157
+msgid "On-site storage only"
+msgstr ""
+
+#: admin/views/settings.php:161
+msgid "Per-visit details"
+msgstr ""
+
+#: admin/views/settings.php:171
+msgid "Daily reports"
+msgstr ""
+
+#: admin/views/settings.php:181
+msgid "Daily totals"
+msgstr ""
+
+#: admin/views/settings.php:191
+msgid "Older data is summarised step by step: per-visit details become daily reports, and daily reports become daily totals."
+msgstr ""
+
+#: admin/views/settings.php:196
+#: admin/views/writer.php:87
+msgid "Advanced"
+msgstr ""
+
+#: admin/views/settings.php:199
+msgid "Delete all Statwrite data when the plugin is deleted"
+msgstr ""
+
+#: admin/views/settings.php:200
+msgid "Off by default, so reinstalling keeps your history."
+msgstr ""
+
+#: admin/views/settings.php:206
+#: admin/views/writer.php:433
+msgid "Save settings"
+msgstr ""
+
+#: admin/views/settings.php:216
+#: includes/class-admin.php:140
+msgid "Remove the site key and disconnect from the console?"
+msgstr ""
+
+#: admin/views/settings.php:222
+msgid "Diagnostics"
+msgstr ""
+
+#: admin/views/settings.php:226
+msgid "Scheduled processing"
+msgstr ""
+
+#: admin/views/settings.php:228
+msgid "Active — "
+msgstr ""
+
+#: admin/views/settings.php:228
+msgid "Disabled"
+msgstr ""
+
+#: admin/views/settings.php:232
+msgid "Last processed"
+msgstr ""
+
+#: admin/views/settings.php:236
+msgid "Current queue"
+msgstr ""
+
+#: admin/views/settings.php:237
+msgid "in"
+msgstr ""
+
+#: admin/views/settings.php:237
+msgid "files"
+msgstr ""
+
+#: admin/views/settings.php:240
+#: admin/views/settings.php:272
+msgid "Queue directory"
+msgstr ""
+
+#: admin/views/settings.php:241
+#: admin/views/settings.php:273
+msgid "Writable"
+msgstr ""
+
+#: admin/views/settings.php:241
+#: admin/views/settings.php:273
+msgid "Not writable"
+msgstr ""
+
+#: admin/views/settings.php:251
+msgid "If you use full-page caching, clear it once after activation so the tracker is included in cached pages."
+msgstr ""
+
+#: admin/views/settings.php:252
+msgid "If DISABLE_WP_CRON is enabled, set a real server cron for wphs_aggregate or use the manual processing button."
+msgstr ""
+
+#: admin/views/settings.php:256
+msgid "Queued events"
+msgstr ""
+
+#: admin/views/settings.php:268
+msgid "Next attempt / schedule"
+msgstr ""
+
+#: admin/views/settings.php:287
+msgid "Purge old local data"
+msgstr ""
+
+#: admin/views/settings.php:292
+msgid "If DISABLE_WP_CRON is enabled, set a real server cron for wphs_cloud_sync or use the send-now button."
+msgstr ""
+
+#: admin/views/site-status.php:48
+msgid "sec"
+msgstr ""
+
+#: admin/views/site-status.php:73
+msgid "Critical"
+msgstr ""
+
+#: admin/views/site-status.php:74
+msgid "High"
+msgstr ""
+
+#: admin/views/site-status.php:75
+msgid "Medium"
+msgstr ""
+
+#: admin/views/site-status.php:76
+msgid "Low"
+msgstr ""
+
+#: admin/views/site-status.php:91
+msgid "Headers"
+msgstr ""
+
+#: admin/views/site-status.php:92
+msgid "SSL"
+msgstr ""
+
+#: admin/views/site-status.php:93
+msgid "Vulnerabilities"
+msgstr ""
+
+#: admin/views/site-status.php:108
+msgid "Online"
+msgstr ""
+
+#: admin/views/site-status.php:108
+msgid "Offline"
+msgstr ""
+
+#: admin/views/site-status.php:108
+msgid "Unknown"
+msgstr ""
+
+#: admin/views/site-status.php:115
+msgid "Site status"
+msgstr ""
+
+#: admin/views/site-status.php:126
+msgid "Failed to fetch site status from the console:"
+msgstr ""
+
+#: admin/views/site-status.php:127
+msgid "Check connection"
+msgstr ""
+
+#: admin/views/site-status.php:131
+msgid "Could not reach the console; showing the last saved data."
+msgstr ""
+
+#: admin/views/site-status.php:137
+msgid "Latest speed test"
+msgstr ""
+
+#: admin/views/site-status.php:138
+msgid "Mobile and desktop"
+msgstr ""
+
+#: admin/views/site-status.php:142
+msgid "No speed test recorded yet."
+msgstr ""
+
+#: admin/views/site-status.php:147
+#: includes/class-reports.php:578
+msgid "Mobile"
+msgstr ""
+
+#: admin/views/site-status.php:148
+#: includes/class-reports.php:577
+msgid "Desktop"
+msgstr ""
+
+#: admin/views/site-status.php:161
+#: admin/views/site-status.php:200
+msgid "Tested:"
+msgstr ""
+
+#: admin/views/site-status.php:163
+msgid "No test recorded"
+msgstr ""
+
+#: admin/views/site-status.php:170
+msgid "Speed test details in the console"
+msgstr ""
+
+#: admin/views/site-status.php:175
+msgid "Latest security test"
+msgstr ""
+
+#: admin/views/site-status.php:176
+msgid "If available"
+msgstr ""
+
+#: admin/views/site-status.php:180
+msgid "No security test recorded yet."
+msgstr ""
+
+#: admin/views/site-status.php:186
+msgid "Security score"
+msgstr ""
+
+#: admin/views/site-status.php:215
+msgid "Security test details in the console"
+msgstr ""
+
+#: admin/views/site-status.php:220
+msgid "Monitoring"
+msgstr ""
+
+#: admin/views/site-status.php:221
+msgid "24 hours"
+msgstr ""
+
+#: admin/views/site-status.php:225
+msgid "Monitoring is not active or no data has been recorded."
+msgstr ""
+
+#: admin/views/site-status.php:230
+msgid "Uptime"
+msgstr ""
+
+#: admin/views/site-status.php:243
+msgid "Valid"
+msgstr ""
+
+#: admin/views/site-status.php:243
+msgid "Invalid"
+msgstr ""
+
+#: admin/views/site-status.php:246
+msgid "Last check:"
+msgstr ""
+
+#: admin/views/site-status.php:249
+msgid "Monitoring details in the console"
+msgstr ""
+
+#: admin/views/writer.php:53
+msgid "— Default —"
+msgstr ""
+
+#: admin/views/writer.php:67
+msgid "Write SEO-ready articles for this site and send them straight to your posts."
+msgstr ""
+
+#: admin/views/writer.php:76
+msgid "Writing method"
+msgstr ""
+
+#: admin/views/writer.php:80
+msgid "Recommended"
+msgstr ""
+
+#: admin/views/writer.php:82
+msgid "No API key needed. The console studies your existing posts, adds internal links and images from your media library, and fills in SEO fields."
+msgstr ""
+
+#: admin/views/writer.php:86
+msgid "Your own AI provider"
+msgstr ""
+
+#: admin/views/writer.php:89
+msgid "Use your own API key from OpenAI, Gemini, Claude, OpenRouter, AvalAI, GapGPT or any OpenAI-compatible service. You configure everything yourself."
+msgstr ""
+
+#: admin/views/writer.php:98
+msgid "The separate \"WP-Hub Content Connector\" plugin is active. Statwrite now includes it; deactivate it before connecting here."
+msgstr ""
+
+#: admin/views/writer.php:104
+msgid "Connect this site in three steps"
+msgstr ""
+
+#: admin/views/writer.php:105
+msgid "About two minutes"
+msgstr ""
+
+#: admin/views/writer.php:111
+msgid "Create a free account and add this site"
+msgstr ""
+
+#: admin/views/writer.php:112
+msgid "Sign up in the WP-Hub console, add your domain and verify it."
+msgstr ""
+
+#: admin/views/writer.php:113
+msgid "Open the console"
+msgstr ""
+
+#: admin/views/writer.php:119
+msgid "Copy the site key"
+msgstr ""
+
+#: admin/views/writer.php:120
+msgid "On your site page in the console, open \"Connect WordPress\" and copy the key that starts with wphs_."
+msgstr ""
+
+#: admin/views/writer.php:126
+msgid "Paste it here"
+msgstr ""
+
+#: admin/views/writer.php:130
+msgid "Connect"
+msgstr ""
+
+#: admin/views/writer.php:133
+msgid "Ask a site administrator to connect the console."
+msgstr ""
+
+#: admin/views/writer.php:138
+msgid "The same key also turns on speed, security and uptime reports on the Statwrite dashboard. You can remove it at any time in Settings."
+msgstr ""
+
+#: admin/views/writer.php:144
+msgid "Connecting to the console"
+msgstr ""
+
+#: admin/views/writer.php:145
+msgid "Site key connected"
+msgstr ""
+
+#: admin/views/writer.php:148
+msgid "Finishing the connection so the console can write articles here. This takes a few seconds."
+msgstr ""
+
+#: admin/views/writer.php:150
+msgid "Try again"
+msgstr ""
+
+#: admin/views/writer.php:153
+msgid "A site administrator needs to open this page once to finish connecting."
+msgstr ""
+
+#: admin/views/writer.php:160
+msgid "Articles left this period"
+msgstr ""
+
+#: admin/views/writer.php:165
+msgid "Free public test period"
+msgstr ""
+
+#: admin/views/writer.php:166
+msgid "Plan"
+msgstr ""
+
+#: admin/views/writer.php:167
+msgid "Connection"
+msgstr ""
+
+#: admin/views/writer.php:168
+msgid "Open Content Studio"
+msgstr ""
+
+#: admin/views/writer.php:169
+msgid "Competitor analysis, content health and topic ideas are available in the Content Studio on the console."
+msgstr ""
+
+#: admin/views/writer.php:176
+#: admin/views/writer.php:463
+msgid "New article"
+msgstr ""
+
+#: admin/views/writer.php:177
+msgid "Written by the console"
+msgstr ""
+
+#: admin/views/writer.php:180
+#: admin/views/writer.php:467
+msgid "Topic or title"
+msgstr ""
+
+#: admin/views/writer.php:181
+msgid "e.g. How to choose a gaming laptop in 2026"
+msgstr ""
+
+#: admin/views/writer.php:182
+#: admin/views/writer.php:469
+msgid "Focus keyword"
+msgstr ""
+
+#: admin/views/writer.php:184
+#: admin/views/writer.php:471
+msgid "Category"
+msgstr ""
+
+#: admin/views/writer.php:186
+#: admin/views/writer.php:473
+msgid "Tone"
+msgstr ""
+
+#: admin/views/writer.php:192
+#: admin/views/writer.php:479
+msgid "Length"
+msgstr ""
+
+#: admin/views/writer.php:199
+#: admin/views/writer.php:486
+msgid "More options"
+msgstr ""
+
+#: admin/views/writer.php:201
+#: admin/views/writer.php:488
+msgid "Audience"
+msgstr ""
+
+#: admin/views/writer.php:203
+#: admin/views/writer.php:490
+msgid "Internal links"
+msgstr ""
+
+#: admin/views/writer.php:205
+#: admin/views/writer.php:497
+msgid "Add an FAQ section with schema"
+msgstr ""
+
+#: admin/views/writer.php:206
+msgid "Use images from the media library"
+msgstr ""
+
+#: admin/views/writer.php:207
+#: admin/views/writer.php:498
+msgid "Extra instructions"
+msgstr ""
+
+#: admin/views/writer.php:212
+msgid "Write with the console"
+msgstr ""
+
+#: admin/views/writer.php:219
+msgid "Your articles"
+msgstr ""
+
+#: admin/views/writer.php:223
+msgid "Loading…"
+msgstr ""
+
+#: admin/views/writer.php:230
+msgid "Publishing permissions and connection"
+msgstr ""
+
+#: admin/views/writer.php:237
+msgid "Direct publishing"
+msgstr ""
+
+#: admin/views/writer.php:239
+msgid "Allow the console to publish and schedule posts"
+msgstr ""
+
+#: admin/views/writer.php:240
+msgid "When off, articles arrive only as drafts or pending review. Recommended: off."
+msgstr ""
+
+#: admin/views/writer.php:244
+#: admin/views/writer.php:422
+msgid "Author"
+msgstr ""
+
+#: admin/views/writer.php:247
+msgid "First administrator"
+msgstr ""
+
+#: admin/views/writer.php:255
+#: admin/views/writer.php:420
+msgid "Default category"
+msgstr ""
+
+#: admin/views/writer.php:259
+msgid "SEO plugin"
+msgstr ""
+
+#: admin/views/writer.php:261
+msgid "Yoast SEO, Rank Math and All in One SEO receive the SEO title, meta description and focus keyword automatically."
+msgstr ""
+
+#: admin/views/writer.php:265
+msgid "Save"
+msgstr ""
+
+#: admin/views/writer.php:270
+msgid "Recent requests from the console"
+msgstr ""
+
+#: admin/views/writer.php:276
+msgid "Accepted"
+msgstr ""
+
+#: admin/views/writer.php:276
+msgid "Rejected"
+msgstr ""
+
+#: admin/views/writer.php:289
+msgid "You pay your provider directly and are responsible for its terms. Prefer not to manage keys?"
+msgstr ""
+
+#: admin/views/writer.php:290
+msgid "Use the WP-Hub console instead"
+msgstr ""
+
+#: admin/views/writer.php:300
+msgid "AI provider"
+msgstr ""
+
+#: admin/views/writer.php:301
+msgid "Any OpenAI-compatible API"
+msgstr ""
+
+#: admin/views/writer.php:304
+#: admin/views/writer.php:447
+msgid "Provider"
+msgstr ""
+
+#: admin/views/writer.php:309
+msgid "International"
+msgstr ""
+
+#: admin/views/writer.php:316
+msgid "Iranian (no VPN needed)"
+msgstr ""
+
+#: admin/views/writer.php:323
+msgid "Other"
+msgstr ""
+
+#: admin/views/writer.php:328
+msgid "Get an API key"
+msgstr ""
+
+#: admin/views/writer.php:328
+msgid "Open Settings → Connectors"
+msgstr ""
+
+#: admin/views/writer.php:330
+msgid "WordPress sends the request with the AI provider and key you connected in Settings → Connectors. No key is stored by Statwrite."
+msgstr ""
+
+#: admin/views/writer.php:331
+msgid "API base URL"
+msgstr ""
+
+#: admin/views/writer.php:333
+msgid "API key"
+msgstr ""
+
+#: admin/views/writer.php:336
+msgid "A key is saved. Leave empty to keep it."
+msgstr ""
+
+#: admin/views/writer.php:339
+msgid "Model"
+msgstr ""
+
+#: admin/views/writer.php:343
+msgid "Creativity (temperature)"
+msgstr ""
+
+#: admin/views/writer.php:345
+msgid "Max output tokens"
+msgstr ""
+
+#: admin/views/writer.php:348
+msgid "Test connection and load models"
+msgstr ""
+
+#: admin/views/writer.php:356
+msgid "About your site"
+msgstr ""
+
+#: admin/views/writer.php:357
+msgid "The more precise, the better the articles"
+msgstr ""
+
+#: admin/views/writer.php:360
+msgid "Site name"
+msgstr ""
+
+#: admin/views/writer.php:362
+msgid "Domain"
+msgstr ""
+
+#: admin/views/writer.php:364
+msgid "Main topic or niche"
+msgstr ""
+
+#: admin/views/writer.php:365
+msgid "e.g. Online store for laptops and gaming gear"
+msgstr ""
+
+#: admin/views/writer.php:366
+msgid "About the business or store"
+msgstr ""
+
+#: admin/views/writer.php:367
+msgid "Who you are, what makes you different, shipping, warranty, city…"
+msgstr ""
+
+#: admin/views/writer.php:368
+msgid "Main products or services"
+msgstr ""
+
+#: admin/views/writer.php:370
+msgid "Target audience"
+msgstr ""
+
+#: admin/views/writer.php:372
+msgid "Region or country"
+msgstr ""
+
+#: admin/views/writer.php:374
+msgid "Brand voice"
+msgstr ""
+
+#: admin/views/writer.php:380
+msgid "Article language"
+msgstr ""
+
+#: admin/views/writer.php:387
+msgid "Writing rules"
+msgstr ""
+
+#: admin/views/writer.php:388
+msgid "Applied to every article"
+msgstr ""
+
+#: admin/views/writer.php:391
+msgid "System prompt"
+msgstr ""
+
+#: admin/views/writer.php:392
+msgid "Reset to default"
+msgstr ""
+
+#: admin/views/writer.php:394
+msgid "Your site details above are added to this prompt automatically."
+msgstr ""
+
+#: admin/views/writer.php:395
+msgid "House rules"
+msgstr ""
+
+#: admin/views/writer.php:396
+msgid "e.g. Never mention competitors by name. Always end with a call to action to our shop."
+msgstr ""
+
+#: admin/views/writer.php:397
+msgid "Default length"
+msgstr ""
+
+#: admin/views/writer.php:403
+msgid "Internal links per article"
+msgstr ""
+
+#: admin/views/writer.php:405
+msgid "Add an FAQ section with schema by default"
+msgstr ""
+
+#: admin/views/writer.php:411
+msgid "Saving articles"
+msgstr ""
+
+#: admin/views/writer.php:412
+msgid "Nothing is published without you"
+msgstr ""
+
+#: admin/views/writer.php:415
+#: admin/views/writer.php:492
+msgid "Save as"
+msgstr ""
+
+#: admin/views/writer.php:417
+#: admin/views/writer.php:494
+msgid "Draft"
+msgstr ""
+
+#: admin/views/writer.php:418
+#: admin/views/writer.php:495
+msgid "Pending review"
+msgstr ""
+
+#: admin/views/writer.php:424
+msgid "The user who writes it"
+msgstr ""
+
+#: admin/views/writer.php:435
+msgid "Cancel"
+msgstr ""
+
+#: admin/views/writer.php:442
+msgid "An administrator needs to set up the AI provider first."
+msgstr ""
+
+#: admin/views/writer.php:452
+msgid "Not tested"
+msgstr ""
+
+#: admin/views/writer.php:456
+msgid "Edit settings"
+msgstr ""
+
+#: admin/views/writer.php:464
+msgid "Saved as a draft for you to review"
+msgstr ""
+
+#: admin/views/writer.php:503
+msgid "Write article"
+msgstr ""
+
+#: admin/views/writer.php:510
+msgid "Recent AI articles"
+msgstr ""
+
+#: admin/views/writer.php:515
+#: includes/class-admin.php:148
+msgid "No articles yet. Write your first one above."
+msgstr ""
+
+#: admin/views/writer.php:524
+#: includes/class-admin.php:143
+msgid "Preview"
+msgstr ""
+
+#: admin/views/writer.php:525
+#: includes/class-admin.php:144
+msgid "Edit"
+msgstr ""
+
+#: admin/views/writer.php:539
+#: includes/class-admin.php:150
+msgid "Close"
+msgstr ""
+
+#. translators: %s: plugin author name.
+#: includes/class-admin.php:11
+#, php-format
+msgid "by %s"
+msgstr ""
+
+#: includes/class-admin.php:57
+#: includes/class-admin.php:58
+msgid "Statwrite"
+msgstr ""
+
+#: includes/class-admin.php:68
+#: includes/class-admin.php:69
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-admin.php:133
+msgid "Working…"
+msgstr ""
+
+#: includes/class-admin.php:134
+msgid "Testing the connection…"
+msgstr ""
+
+#: includes/class-admin.php:135
+msgid "Writing the article. This can take one to three minutes; keep this page open."
+msgstr ""
+
+#: includes/class-admin.php:136
+msgid "The console is writing the article. You can stay here or come back later."
+msgstr ""
+
+#: includes/class-admin.php:137
+msgid "Request failed. Try again."
+msgstr ""
+
+#: includes/class-admin.php:138
+msgid "Replace the system prompt with the default text?"
+msgstr ""
+
+#: includes/class-admin.php:141
+msgid "The provider did not list models; type the model name."
+msgstr ""
+
+#: includes/class-admin.php:142
+msgid "models loaded — pick one from the list."
+msgstr ""
+
+#: includes/class-admin.php:145
+msgid "Send as draft"
+msgstr ""
+
+#: includes/class-admin.php:146
+msgid "Publish now"
+msgstr ""
+
+#: includes/class-admin.php:147
+msgid "View post"
+msgstr ""
+
+#: includes/class-admin.php:149
+msgid "words"
+msgstr ""
+
+#. translators: Used as "3 of 10" for the remaining article quota.
+#: includes/class-admin.php:152
+msgid "of"
+msgstr ""
+
+#: includes/class-admin.php:155
+msgid "Error"
+msgstr ""
+
+#: includes/class-admin.php:156
+msgid "Pending"
+msgstr ""
+
+#: includes/class-admin.php:160
+msgid "Writing…"
+msgstr ""
+
+#: includes/class-admin.php:161
+msgid "Ready to send"
+msgstr ""
+
+#: includes/class-admin.php:162
+msgid "Sent to site"
+msgstr ""
+
+#: includes/class-admin.php:163
+msgid "Sending failed"
+msgstr ""
+
+#: includes/class-admin.php:164
+msgid "Failed"
+msgstr ""
+
+#: includes/class-admin.php:182
+#: includes/class-admin.php:194
+#: includes/class-admin.php:234
+#: includes/class-admin.php:244
+#: includes/class-admin.php:438
+#: includes/class-aggregator.php:848
+#: includes/class-writer.php:151
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-admin.php:287
+msgid "The site key was removed and the console was disconnected."
+msgstr ""
+
+#. translators: %1$s: number of sent events; %2$s: number of queued events.
+#: includes/class-admin.php:299
+#, php-format
+msgid "%1$s events were sent to the console; %2$s events remain queued."
+msgstr ""
+
+#: includes/class-admin.php:304
+msgid "The queue was empty; nothing to send."
+msgstr ""
+
+#: includes/class-admin.php:307
+msgid "Cloud mode is not active."
+msgstr ""
+
+#: includes/class-admin.php:308
+#: includes/class-cloud.php:332
+msgid "The site connection key is not set."
+msgstr ""
+
+#: includes/class-admin.php:309
+msgid "The next attempt is not allowed yet; try again later."
+msgstr ""
+
+#: includes/class-admin.php:310
+msgid "Another process is already running."
+msgstr ""
+
+#: includes/class-admin.php:313
+msgid "Sync failed: "
+msgstr ""
+
+#: includes/class-admin.php:340
+msgid "Statwrite: the WP-Hub console did not answer, so analytics switched to local mode."
+msgstr ""
+
+#. translators: 1: hours without an answer, 2: date and time of the switch.
+#: includes/class-admin.php:344
+#, php-format
+msgid "There was no answer from the console for %1$s hours, so on %2$s visits started being stored on this host instead. Nothing was lost: queued visits were counted locally. This usually happens when international internet is cut (national internet) and hosts in Iran cannot reach the console."
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "Last error:"
+msgstr ""
+
+#: includes/class-admin.php:353
+msgid "Test and return to cloud mode"
+msgstr ""
+
+#: includes/class-admin.php:354
+msgid "Stay in local mode"
+msgstr ""
+
+#: includes/class-admin.php:360
+msgid "National internet warning:"
+msgstr ""
+
+#: includes/class-admin.php:361
+msgid "If international internet is cut (national internet), hosts inside Iran lose access to the WP-Hub console and there is nothing we can do about it from our side. In that case Statwrite switches analytics to local storage on this host after 6 hours without an answer, so no visits are lost; writing and publishing articles through the console stays unavailable until the connection returns."
+msgstr ""
+
+#: includes/class-admin.php:362
+msgid "Got it, hide this"
+msgstr ""
+
+#: includes/class-admin.php:408
+msgid "The console answered; analytics are sent to the cloud again."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-admin.php:410
+#, php-format
+msgid "The console still does not answer, so local mode stays on: %s"
+msgstr ""
+
+#: includes/class-admin.php:419
+msgid "Analytics stay in local mode. You can switch back to cloud mode in the settings at any time."
+msgstr ""
+
+#: includes/class-admin.php:432
+msgid "Local analytics data was purged."
+msgstr ""
+
+#: includes/class-ai-provider.php:22
+msgid "WordPress AI (Settings → Connectors)"
+msgstr ""
+
+#: includes/class-ai-provider.php:99
+msgid "Self-hosted (Ollama, LM Studio)"
+msgstr ""
+
+#: includes/class-ai-provider.php:106
+msgid "Other (OpenAI-compatible)"
+msgstr ""
+
+#: includes/class-ai-provider.php:147
+msgid "Connected. The AI provider configured in WordPress answered successfully."
+msgstr ""
+
+#. translators: %s: model name.
+#: includes/class-ai-provider.php:190
+#, php-format
+msgid "Connected. The model \"%s\" answered successfully."
+msgstr ""
+
+#: includes/class-ai-provider.php:264
+msgid "The provider returned an empty answer. Try another model or a higher output token limit."
+msgstr ""
+
+#: includes/class-ai-provider.php:292
+msgid "The WordPress AI Client is not available. It needs WordPress 7.0 or newer with AI enabled."
+msgstr ""
+
+#: includes/class-ai-provider.php:326
+msgid "No AI provider that can write text is connected in WordPress. Add one in Settings → Connectors."
+msgstr ""
+
+#: includes/class-ai-provider.php:339
+msgid "The provider returned an empty answer. Try again or raise the output token limit."
+msgstr ""
+
+#: includes/class-ai-provider.php:359
+msgid "Enter a valid API base URL."
+msgstr ""
+
+#: includes/class-ai-provider.php:363
+msgid "The API base URL must use HTTPS so the key is not sent in plain text."
+msgstr ""
+
+#: includes/class-ai-provider.php:367
+msgid "Enter the API key."
+msgstr ""
+
+#: includes/class-ai-provider.php:371
+msgid "Enter a model name."
+msgstr ""
+
+#. translators: %s: network error message.
+#: includes/class-ai-provider.php:435
+#, php-format
+msgid "Could not reach the provider: %s"
+msgstr ""
+
+#: includes/class-ai-provider.php:465
+msgid "The API key was rejected."
+msgstr ""
+
+#: includes/class-ai-provider.php:466
+msgid "The provider account has no credit left."
+msgstr ""
+
+#: includes/class-ai-provider.php:467
+msgid "Access denied by the provider (the key or your server region may not be allowed)."
+msgstr ""
+
+#: includes/class-ai-provider.php:468
+msgid "The endpoint or model was not found; check the base URL and model name."
+msgstr ""
+
+#: includes/class-ai-provider.php:469
+msgid "Rate limit or quota reached at the provider."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-ai-provider.php:472
+#, php-format
+msgid "The provider returned HTTP %d."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-cloud.php:224
+#, php-format
+msgid "Could not fetch site status from the console (HTTP %d)."
+msgstr ""
+
+#: includes/class-cloud.php:246
+msgid "Connect this site to the WP-Hub console first."
+msgstr ""
+
+#. translators: %s: network error message.
+#: includes/class-cloud.php:275
+#, php-format
+msgid "Could not reach the console: %s"
+msgstr ""
+
+#: includes/class-cloud.php:291
+msgid "The console rejected the site key. Check the key in Settings."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-cloud.php:294
+#, php-format
+msgid "Unexpected response from the console (HTTP %d)."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-cloud.php:365
+msgid "Connected to the console."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-cloud.php:365
+#, php-format
+msgid "Invalid response from the console (HTTP %d)"
+msgstr ""
+
+#: includes/class-collector.php:480
+msgid "Search:"
+msgstr ""
+
+#: includes/class-content-api.php:109
+msgid "The console is not connected to this site."
+msgstr ""
+
+#: includes/class-content-api.php:117
+msgid "The request is not signed."
+msgstr ""
+
+#: includes/class-content-api.php:121
+msgid "The server clock differs too much from the console; check the server time."
+msgstr ""
+
+#: includes/class-content-api.php:136
+msgid "Invalid request signature; reconnect the console."
+msgstr ""
+
+#: includes/class-content-api.php:142
+msgid "Repeated request rejected."
+msgstr ""
+
+#: includes/class-content-api.php:404
+msgid "This post was not created by WP-Hub."
+msgstr ""
+
+#: includes/class-content-api.php:440
+msgid "Direct publishing is turned off in Statwrite; send the article as a draft."
+msgstr ""
+
+#: includes/class-content-api.php:452
+msgid "The article title and content are required."
+msgstr ""
+
+#: includes/class-content-seo.php:38
+msgid "None detected"
+msgstr ""
+
+#: includes/class-reports.php:28
+#: includes/class-reports.php:461
+msgid "Browser detected"
+msgstr ""
+
+#: includes/class-reports.php:29
+msgid "All"
+msgstr ""
+
+#: includes/class-reports.php:30
+#: includes/class-reports.php:462
+msgid "No browser"
+msgstr ""
+
+#: includes/class-reports.php:31
+#: includes/class-reports.php:463
+msgid "Bot"
+msgstr ""
+
+#: includes/class-reports.php:45
+msgid "All recorded visits, including browser-detected, no-browser, and bot traffic."
+msgstr ""
+
+#: includes/class-reports.php:47
+msgid "The browser was not recognized or JavaScript did not run."
+msgstr ""
+
+#: includes/class-reports.php:49
+msgid "Bot-like behavior was detected."
+msgstr ""
+
+#: includes/class-reports.php:51
+msgid "Only visits where the browser was detected."
+msgstr ""
+
+#: includes/class-reports.php:464
+msgid "Server"
+msgstr ""
+
+#: includes/class-reports.php:465
+msgid "Before breakdown"
+msgstr ""
+
+#. translators: %s: number of seconds.
+#: includes/class-reports.php:536
+#, php-format
+msgid "%s second"
+msgid_plural "%s seconds"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of minutes.
+#: includes/class-reports.php:547
+#, php-format
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %1$s: minutes; %2$s: seconds.
+#: includes/class-reports.php:554
+#, php-format
+msgid "%1$s min %2$s sec"
+msgstr ""
+
+#: includes/class-reports.php:563
+msgid "Search"
+msgstr ""
+
+#: includes/class-reports.php:564
+msgid "Social"
+msgstr ""
+
+#: includes/class-reports.php:565
+msgid "Referral"
+msgstr ""
+
+#: includes/class-reports.php:566
+msgid "Paid"
+msgstr ""
+
+#: includes/class-reports.php:567
+msgid "Email"
+msgstr ""
+
+#: includes/class-reports.php:568
+msgid "Campaign"
+msgstr ""
+
+#: includes/class-reports.php:569
+msgid "Internal"
+msgstr ""
+
+#: includes/class-reports.php:579
+msgid "Tablet"
+msgstr ""
+
+#: includes/class-reports.php:587
+msgid "Outbound click"
+msgstr ""
+
+#: includes/class-reports.php:588
+msgid "File download"
+msgstr ""
+
+#: includes/class-reports.php:589
+msgid "Form submission"
+msgstr ""
+
+#: includes/class-reports.php:590
+msgid "Add to cart"
+msgstr ""
+
+#: includes/class-reports.php:591
+msgid "Scroll 25%"
+msgstr ""
+
+#: includes/class-reports.php:592
+msgid "Scroll 50%"
+msgstr ""
+
+#: includes/class-reports.php:593
+msgid "Scroll 75%"
+msgstr ""
+
+#: includes/class-reports.php:594
+msgid "Scroll 100%"
+msgstr ""
+
+#: includes/class-writer.php:112
+msgid "Professional"
+msgstr ""
+
+#: includes/class-writer.php:113
+msgid "Friendly"
+msgstr ""
+
+#: includes/class-writer.php:114
+msgid "Educational"
+msgstr ""
+
+#: includes/class-writer.php:115
+msgid "Persuasive (sales)"
+msgstr ""
+
+#: includes/class-writer.php:116
+msgid "Formal"
+msgstr ""
+
+#: includes/class-writer.php:117
+msgid "Casual"
+msgstr ""
+
+#: includes/class-writer.php:123
+msgid "Short (about 800 words)"
+msgstr ""
+
+#: includes/class-writer.php:124
+msgid "Medium (about 1,500 words)"
+msgstr ""
+
+#: includes/class-writer.php:125
+msgid "Long (about 2,500 words)"
+msgstr ""
+
+#: includes/class-writer.php:257
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-writer.php:299
+msgid "This does not look like a site key. Copy the whole key from the console."
+msgstr ""
+
+#: includes/class-writer.php:347
+msgid "Add the site key first."
+msgstr ""
+
+#: includes/class-writer.php:351
+msgid "Deactivate the separate \"WP-Hub Content Connector\" plugin first; Statwrite now includes it."
+msgstr ""
+
+#. translators: %s: error message from the console.
+#: includes/class-writer.php:381
+#, php-format
+msgid "Connected, but the console could not reach this site yet: %s"
+msgstr ""
+
+#: includes/class-writer.php:446
+#: includes/class-writer.php:539
+msgid "Enter the article topic or title."
+msgstr ""
+
+#: includes/class-writer.php:483
+msgid "Enter the API key for this new address before testing it."
+msgstr ""
+
+#: includes/class-writer.php:521
+msgid "Set up your AI provider first."
+msgstr ""
+
+#: includes/class-writer.php:560
+msgid "The model did not return a usable article. Try again, or raise the output token limit."
+msgstr ""
